@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+backend/recruitment.db
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+backend/.env
+.DS_Store
