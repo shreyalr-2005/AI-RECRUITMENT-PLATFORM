@@ -22,4 +22,7 @@ class Candidate(Base):
     resume_filename = Column(String(240), default="")
     resume_text = Column(Text, default="")
     skills = Column(Text, default="")
+    github_url = Column(String(500), default="")
+    linkedin_url = Column(String(500), default="")
+    portfolio_url = Column(String(500), default="")
     created_at = Column(DateTime, default=datetime.utcnow)

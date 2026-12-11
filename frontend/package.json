@@ -2,7 +2,15 @@
   "name": "ai-recruitment-platform",
   "version": "1.0.0",
   "private": true,
-  "scripts": {"dev": "next dev", "build": "next build", "start": "next start", "lint": "next lint"},
+  "scripts": {
+    "dev": "next dev",
+    "dev:chrome": "powershell -ExecutionPolicy Bypass -File ../open-app.ps1 -Browser chrome",
+    "dev:opera": "powershell -ExecutionPolicy Bypass -File ../open-app.ps1 -Browser opera",
+    "dev:external": "powershell -ExecutionPolicy Bypass -File ../open-app.ps1 -Browser default",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
   "dependencies": {
     "lucide-react": "^0.468.0",
     "next": "14.2.21",
